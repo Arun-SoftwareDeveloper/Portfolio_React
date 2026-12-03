@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48" fill="none">
+  <defs>
+    <linearGradient id="logo-v4-grad" x1="0" y1="0" x2="68" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0070F3" />
+      <stop offset="100%" stop-color="#6927FF" />
+    </linearGradient>
+  </defs>
+  <!-- AR Strokes -->
+  <path d="M8 39L18.5 11H23.5L28 23.5M12.5 30H24.5M31 39V11H41C45.5 11 48.5 13.8 48.5 18.2C48.5 22.6 45.5 25.4 41 25.4H31M39.5 25.4L48.5 39" stroke="url(#logo-v4-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- AI Node Spark -->
+  <circle cx="57" cy="13" r="4.5" fill="#38BDF8" />
+  <path d="M57 5V8M57 18V21M49 13H52M62 13H65" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+</svg>

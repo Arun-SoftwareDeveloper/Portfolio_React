@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="og-brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0070F3" />
+      <stop offset="100%" stop-color="#6927FF" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#FAFAFC" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="2" />
+
+  <!-- Top Brand -->
+  <rect x="96" y="96" width="56" height="56" rx="14" fill="url(#og-brand)" />
+  <text x="124" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="800">AR</text>
+  <text x="172" y="132" fill="#0B0F19" font-family="Inter, sans-serif" font-size="24" font-weight="700">Arun Ramasamy</text>
+
+  <!-- Headline -->
+  <text x="96" y="250" fill="#0B0F19" font-family="Inter, sans-serif" font-size="68" font-weight="800">Build. Innovate.</text>
+  <text x="96" y="330" fill="#6927FF" font-family="Inter, sans-serif" font-size="68" font-weight="800">Grow _</text>
+
+  <!-- Subtitle -->
+  <text x="96" y="395" fill="#475467" font-family="Inter, sans-serif" font-size="24" font-weight="500">
+    Software Engineer · Frontend &amp; Full Stack · Nearly 3 Years at Resulticks
+  </text>
+  <text x="96" y="432" fill="#475467" font-family="Inter, sans-serif" font-size="22" font-weight="400">
+    React · Next.js · TypeScript · Genie AI Voice &amp; Socket Client · RESUL · Nexus
+  </text>
+
+  <!-- Pills -->
+  <rect x="96" y="480" width="276" height="44" rx="22" fill="#ECFDF3" stroke="#A6F4C5" />
+  <text x="234" y="508" text-anchor="middle" fill="#027A48" font-family="Inter, sans-serif" font-size="16" font-weight="600">Open to Relocation (India)</text>
+
+  <rect x="388" y="480" width="196" height="44" rx="22" fill="#F3EEFF" stroke="#D9C6FF" />
+  <text x="486" y="508" text-anchor="middle" fill="#6927FF" font-family="Inter, sans-serif" font-size="16" font-weight="600">Immediate Joiner</text>
+</svg>

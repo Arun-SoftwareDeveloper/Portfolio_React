@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none">
+  <defs>
+    <linearGradient id="logo-v3-grad" x1="4" y1="4" x2="60" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6927FF" />
+      <stop offset="100%" stop-color="#0070F3" />
+    </linearGradient>
+  </defs>
+  <!-- Beveled Architectural Frame -->
+  <path d="M10 4H54L60 10V38L54 44H10L4 38V10L10 4Z" stroke="url(#logo-v3-grad)" stroke-width="2.8" fill="url(#logo-v3-grad)" fill-opacity="0.08" />
+  <!-- Sharp AR -->
+  <path d="M14 35L22.5 13H26.5L30.5 24M17 28.5H27.5M33.5 35V13H42.5C46.2 13 48.8 15.4 48.8 19.2C48.8 23 46.2 25.4 42.5 25.4H33.5M41 25.4L48.8 35" stroke="url(#logo-v3-grad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

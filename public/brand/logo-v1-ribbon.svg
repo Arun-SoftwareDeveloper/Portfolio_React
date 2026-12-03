@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none">
+  <defs>
+    <linearGradient id="logo-v1-grad" x1="0" y1="0" x2="64" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0070F3" />
+      <stop offset="55%" stop-color="#5B3DF5" />
+      <stop offset="100%" stop-color="#6927FF" />
+    </linearGradient>
+  </defs>
+  <!-- Letter A -->
+  <path d="M4 42L18 6H25L34 30L28 42H22L19.5 34H11.5L9 42H4ZM13.5 28H18L15.8 20.5L13.5 28Z" fill="url(#logo-v1-grad)" />
+  <!-- Interlocking R -->
+  <path d="M30 6H46C53.2 6 58 10.2 58 16.8C58 21.6 55.1 25.1 50.4 26.5L59 42H51.8L44 27.6H36.5V42H30V6ZM36.5 22H45.2C48.8 22 51.2 20 51.2 16.8C51.2 13.6 48.8 11.6 45.2 11.6H36.5V22Z" fill="url(#logo-v1-grad)" />
+</svg>
