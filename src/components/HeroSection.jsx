@@ -1,8 +1,8 @@
-import React, { useState, useEffect } from 'react';
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Download } from 'lucide-react';
-import { CANDIDATE } from '../data/portfolioContent';
-import HeroSkybridgeBackdrop from './HeroSkybridgeBackdrop';
+import React, { useState, useEffect } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { ArrowRight, Download } from "lucide-react";
+import { CANDIDATE } from "../data/portfolioContent";
+import HeroSkybridgeBackdrop from "./HeroSkybridgeBackdrop";
 
 const headlineContainer = {
   hidden: { opacity: 0 },
@@ -43,14 +43,17 @@ export default function HeroSection() {
       {/* Full-bleed Light & Dark Architectural Skybridge Backdrop */}
       <HeroSkybridgeBackdrop />
 
-      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 pt-10 pb-14 sm:pt-14 sm:pb-18 md:pt-20 md:pb-24">
+      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 pt-8 pb-14 sm:pt-12 sm:pb-18 md:pt-18 md:pb-24">
         <div className="w-full max-w-[580px] flex flex-col items-start">
           {/* Subtle Rotating Role Eyebrow */}
           <div className="mb-3 flex flex-wrap items-center gap-2 min-h-[24px]">
             <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#6927FF] dark:text-[#8B5CF6]">
               Software Engineer
             </span>
-            <span aria-hidden="true" className="text-[#98A2B3] dark:text-[#64748B] text-[12px]">
+            <span
+              aria-hidden="true"
+              className="text-[#98A2B3] dark:text-[#64748B] text-[12px]"
+            >
               ·
             </span>
             <div className="relative h-[20px] flex items-center overflow-hidden">
@@ -88,8 +91,17 @@ export default function HeroSection() {
             <motion.span variants={headlineLine} className="block">
               Innovate
             </motion.span>
-            <motion.span variants={headlineLine} className="block text-[#6927FF] dark:text-[#7C3AED]">
-              Grow <span aria-hidden="true" className="inline-block motion-safe:animate-cursor-blink">_</span>
+            <motion.span
+              variants={headlineLine}
+              className="block text-[#6927FF] dark:text-[#7C3AED]"
+            >
+              Grow{" "}
+              <span
+                aria-hidden="true"
+                className="inline-block motion-safe:animate-cursor-blink"
+              >
+                _
+              </span>
             </motion.span>
           </motion.h1>
 
@@ -114,13 +126,16 @@ export default function HeroSection() {
               <span
                 key={pill.label}
                 className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[13px] font-semibold border ${
-                  pill.variant === 'green'
-                    ? 'bg-[#ECFDF3] dark:bg-[#10B981]/15 text-[#027A48] dark:text-[#34D399] border-[#A6F4C5] dark:border-[#10B981]/30'
-                    : 'bg-[#F3EEFF] dark:bg-[#8B5CF6]/20 text-[#6927FF] dark:text-[#C4B5FD] border-[#D9C6FF] dark:border-[#8B5CF6]/35'
+                  pill.variant === "green"
+                    ? "bg-[#ECFDF3] dark:bg-[#10B981]/15 text-[#027A48] dark:text-[#34D399] border-[#A6F4C5] dark:border-[#10B981]/30"
+                    : "bg-[#F3EEFF] dark:bg-[#8B5CF6]/20 text-[#6927FF] dark:text-[#C4B5FD] border-[#D9C6FF] dark:border-[#8B5CF6]/35"
                 }`}
               >
-                {pill.variant === 'green' && (
-                  <span aria-hidden="true" className="w-2 h-2 rounded-full bg-[#10B981]" />
+                {pill.variant === "green" && (
+                  <span
+                    aria-hidden="true"
+                    className="w-2 h-2 rounded-full bg-[#10B981]"
+                  />
                 )}
                 {pill.label}
               </span>
